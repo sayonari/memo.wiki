@@ -10,6 +10,10 @@ Windowsの場合には，RetroArchじゃなくても，PC98エミュは色々あ
 - OS: macOS Big Sur (バージョン 11.4)
 
 # RetroArch インストール
+以下のページを参考にすると良い．PC98エミュ作成（改変）者による解説なので，PC９８エミュ導入までかかれている．
+
+[マルチエミュレータシステム『RetroArch』](https://domisan.sakura.ne.jp/article/retroarch/retroarch.html)
+
 ## バイナリをダウンロード
 [RetroArchのページ](https://www.retroarch.com/)から，自分の環境にあったものをダウンロードしてください．
 
