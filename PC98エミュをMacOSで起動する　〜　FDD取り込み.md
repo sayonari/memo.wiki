@@ -1,13 +1,32 @@
 # はじめに
-目的
+
+RetroArch を使って，今までMacでの起動が絶望的であったPC98環境を構築して楽しもう！というものです．
+
+「MacOSで」と行ってますが，RetroArchにて，WindowsでもLinuxでも動くので，それぞれ自分にあった環境で動かしてください．
+Windowsの場合には，RetroArchじゃなくても，PC98エミュは色々あるので，それを直接使ったほうが便利だとは思いますけどね．
 
 # 環境
 - MacBook Air (M1, 2020) メモリ 16GB
 - OS: macOS Big Sur (バージョン 11.4)
 
 # RetroArch インストール
+## バイナリをダウンロード
+[RetroArchのページ](https://www.retroarch.com/)から，自分の環境にあったものをダウンロードしてください．
 
-# np2kai インストール
+## インストール
+Macはいつもどおり，アプリをApplicationフォルダにコピーする画面が出るので，ドラッグアンドドロップしましょう．
+
+## 各種設定
+- 更新
+- 言語設定
+- メニュー表示形式設定
+- 画面表示設定
+- ホットキーの設定
+- お気に入りフォルダ登録
+
+
+
+# np2kai（PC98エミュ） インストール
 `.dylib` が `buildbot.libretro.com` に存在するなら， RetroArch のコア一覧からインストールすれば良い．  
 https://buildbot.libretro.com/
 
