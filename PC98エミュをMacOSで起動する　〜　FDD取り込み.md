@@ -57,7 +57,11 @@ $ make install
 - ITF.ROM
 - SOUND.ROM
 
-
+3. NP2kai を起動
+パスが通ってるなら，ターミナルから以下を実行するだけ．
+```shell
+$ sdlnp21kai
+```
 
 
 
