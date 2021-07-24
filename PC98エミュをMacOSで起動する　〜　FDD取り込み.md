@@ -89,6 +89,6 @@ $ dd if/dev/zero of=イメージ名.xdf bs=xxxxxxx count=1
 RetroArch: [https://www.retroarch.com/](https://www.retroarch.com/)  
 Neko Project II (NP2) 改変: [https://domisan.sakura.ne.jp/article/np2kai/np2kai.html](https://domisan.sakura.ne.jp/article/np2kai/np2kai.html)  
 NP2kai (github): [https://github.com/AZO234/NP2kai](https://github.com/AZO234/NP2kai)  
-ND Web版: [https://euee.web.fc2.com/tool/html/ndh.html](https://euee.web.fc2.com/tool/html/ndh.html)
+ND Web版: [https://euee.web.fc2.com/tool/html/ndh.html](https://euee.web.fc2.com/tool/html/ndh.html)  
 homebrew-wine: [https://github.com/Gcenx/homebrew-wine](https://github.com/Gcenx/homebrew-wine)  
 Disk Explorer: [https://hp.vector.co.jp/authors/VA013937/editdisk/index.html](https://hp.vector.co.jp/authors/VA013937/editdisk/index.html)  
