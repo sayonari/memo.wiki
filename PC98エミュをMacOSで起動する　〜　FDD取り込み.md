@@ -92,6 +92,10 @@ Windows 用ソフトなので，動かすためには， [Wine](https://github.c
 $ dd if/dev/zero of=イメージ名.xdf bs=xxxxxxx count=1
 ```
 
+
+# 勉強用リンク
+Melog「PC-98用FDイメージ一覧」[https://melog.info/archives/2004/09/30223144.html](https://melog.info/archives/2004/09/30223144.html)  
+
 # リンク
 RetroArch: [https://www.retroarch.com/](https://www.retroarch.com/)  
 Neko Project II (NP2) 改変: [https://domisan.sakura.ne.jp/article/np2kai/np2kai.html](https://domisan.sakura.ne.jp/article/np2kai/np2kai.html)  
