@@ -17,6 +17,56 @@ Windowsの場合には，RetroArchじゃなくても，PC98エミュは色々あ
 - MacBook Air (M1, 2020) メモリ 16GB
 - OS: macOS Big Sur (バージョン 11.4)
 
+
+# NP2kai SDL版 のコンパイル
+## SDLライブラリのコピー
+
+## ダウンロード
+
+## コンパイル
+
+openssl を強制再インストールして，パスを通しておく．
+
+```shell
+$ brew reinstall openssl       # reinstall にして強制再インストールする
+$ echo 'export OPENSSL_ROOT_DIR=/opt/homebrew/Cellar/openssl@1.1/1.1.1k' >> ~/.bashrc    # 実際にインストールされた場所を調べて書く．
+```
+
+```shell
+$ brew install cmake ninja sdl sdl_mixer sdl_ttf sdl2 sdl2_mixer sdl2_ttf libusb
+$ cd NP2kai
+$ mkdir build
+$ cd build
+$ cmake .. -D BUILD_SDL=ON
+$ make -j
+```
+## インストール
+
+1. インストール
+```shell
+$ make install
+```
+`/usr/local/bin/sdlnp21kai`にインストールされる．
+
+2. BIOS ファイルの設置.`~/.config/<SDL NP2kai filename>`に置く．  
+今回は，`~/.config/sdlnp21kai`だった．
+
+設置ファイルは以下のもの．
+- BIOS.ROM
+- FONT.ROM
+- ITF.ROM
+- SOUND.ROM
+
+
+
+
+
+
+
+
+
+
+
 # RetroArch インストール
 以下のページを参考にすると良い．PC98エミュ作成（改変）者による解説なので，PC９８エミュ導入までかかれている．
 
