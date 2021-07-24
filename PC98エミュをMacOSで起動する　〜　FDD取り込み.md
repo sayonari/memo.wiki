@@ -89,7 +89,7 @@ Windows 用ソフトなので，動かすためには， [Wine](https://github.c
 
 ## 空のFDDイメージを作成する
 ```shell
-$ dd if/dev/zero of=イメージ名.xdf bs=xxxxxxx count=1
+$ sudo dd if/dev/zero of=イメージ名.xdf bs=1261568 count=1
 ```
 
 
