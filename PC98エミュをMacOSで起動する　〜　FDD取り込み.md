@@ -147,6 +147,11 @@ Windows 用ソフトなので，動かすためには， [Wine](https://github.c
 $ sudo dd if/dev/zero of=イメージ名.xdf bs=1261568 count=1
 ```
 
+## windows にて，USBドライブでフロッピーを1.25MBフォーマットする方法
+https://www.amazon.co.jp/review/RMLSQ0RXLWSOZ
+```
+$ format a: /fs:fat /t:77 /n:8
+```
 
 # 勉強用リンク
 Melog「PC-98用FDイメージ一覧」[https://melog.info/archives/2004/09/30223144.html](https://melog.info/archives/2004/09/30223144.html)  
