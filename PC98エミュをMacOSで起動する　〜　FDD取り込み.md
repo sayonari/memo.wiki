@@ -18,59 +18,6 @@ Windowsの場合には，RetroArchじゃなくても，PC98エミュは色々あ
 - OS: macOS Big Sur (バージョン 11.4)
 
 
-# NP2kai SDL版 のコンパイル
-## SDLライブラリのコピー
-
-## ダウンロード
-
-## コンパイル
-
-openssl を強制再インストールして，パスを通しておく．
-
-```shell
-$ brew reinstall openssl       # reinstall にして強制再インストールする
-$ echo 'export OPENSSL_ROOT_DIR=/opt/homebrew/Cellar/openssl@1.1/1.1.1k' >> ~/.bashrc    # 実際にインストールされた場所を調べて書く．
-```
-
-```shell
-$ brew install cmake ninja sdl sdl_mixer sdl_ttf sdl2 sdl2_mixer sdl2_ttf libusb
-$ cd NP2kai
-$ mkdir build
-$ cd build
-$ cmake .. -D BUILD_SDL=ON
-$ make -j
-```
-## インストール
-
-1. インストール
-```shell
-$ make install
-```
-`/usr/local/bin/sdlnp21kai`にインストールされる．
-
-2. BIOS ファイルの設置.`~/.config/<SDL NP2kai filename>`に置く．  
-今回は，`~/.config/sdlnp21kai`だった．
-
-設置ファイルは以下のもの．
-- BIOS.ROM
-- FONT.ROM
-- ITF.ROM
-- SOUND.ROM
-
-3. NP2kai を起動
-パスが通ってるなら，ターミナルから以下を実行するだけ．
-```shell
-$ sdlnp21kai
-```
-
-
-
-
-
-
-
-
-
 # RetroArch インストール
 以下のページを参考にすると良い．PC98エミュ作成（改変）者による解説なので，PC９８エミュ導入までかかれている．
 
@@ -152,6 +99,57 @@ https://www.amazon.co.jp/review/RMLSQ0RXLWSOZ
 ```
 $ format a: /fs:fat /t:77 /n:8
 ```
+
+
+# NP2kai SDL版 のコンパイル
+RetroArchは嫌だ！単体で動かしたい！という人は，NP2kaiを SDL版としてコンパイルし，実行すると良いと思います．
+
+## SDLライブラリのコピー
+np2kaiのgithubのreadmeの指示通りに，DSLライブラリをダウンロードし，macにコピーする．
+
+## ダウンロード
+np2kaiのgithubリポジトリから，ソースを全部ダウンロードしてくる．
+
+## コンパイル
+
+openssl を強制再インストールして，パスを通しておく．
+
+```shell
+$ brew reinstall openssl       # reinstall にして強制再インストールする
+$ echo 'export OPENSSL_ROOT_DIR=/opt/homebrew/Cellar/openssl@1.1/1.1.1k' >> ~/.bashrc    # 実際にインストールされた場所を調べて書く．
+```
+
+```shell
+$ brew install cmake ninja sdl sdl_mixer sdl_ttf sdl2 sdl2_mixer sdl2_ttf libusb
+$ cd NP2kai
+$ mkdir build
+$ cd build
+$ cmake .. -D BUILD_SDL=ON
+$ make -j
+```
+## インストール
+
+1. インストール
+```shell
+$ make install
+```
+`/usr/local/bin/sdlnp21kai`にインストールされる．
+
+2. BIOS ファイルの設置.`~/.config/<SDL NP2kai filename>`に置く．  
+今回は，`~/.config/sdlnp21kai`だった．
+
+設置ファイルは以下のもの．
+- BIOS.ROM
+- FONT.ROM
+- ITF.ROM
+- SOUND.ROM
+
+3. NP2kai を起動
+パスが通ってるなら，ターミナルから以下を実行するだけ．
+```shell
+$ sdlnp21kai
+```
+
 
 # 勉強用リンク
 Melog「PC-98用FDイメージ一覧」[https://melog.info/archives/2004/09/30223144.html](https://melog.info/archives/2004/09/30223144.html)  
