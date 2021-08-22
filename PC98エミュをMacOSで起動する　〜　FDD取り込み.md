@@ -43,7 +43,9 @@ Macはいつもどおり，アプリをApplicationフォルダにコピーする
 
 # np2kai（PC98エミュ） インストール
 `.dylib` が `buildbot.libretro.com` に存在するなら， RetroArch のコア一覧からインストールすれば良い．  
-https://buildbot.libretro.com/
+https://buildbot.libretro.com/  
+https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/  
+https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/np2kai_libretro.dylib.zip  
 
 存在しない場合は，自分でコンパイルして作成する必要がある． Github のリポジトリからソースをダウンロードして，readme.mdの `Build and Install > libretro core > for Windows/Linux/macOS` を参考にコンパイルすれば，問題なく簡単にコンパイルできる．
 
