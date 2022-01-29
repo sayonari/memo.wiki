@@ -26,6 +26,12 @@ Windowsの場合には，RetroArchじゃなくても，PC98エミュは色々あ
 ## バイナリをダウンロード
 [RetroArchのページ](https://www.retroarch.com/)から，自分の環境にあったものをダウンロードしてください．
 
+- RetroArch with OpenGL (for x86 x64 Macs)
+- RetroArch with Metal (for x86 x64 / ARM Macs)
+
+https://www.libretro.com/index.php/category/mac-m1/
+
+
 ## インストール
 Macはいつもどおり，アプリをApplicationフォルダにコピーする画面が出るので，ドラッグアンドドロップしましょう．
 
