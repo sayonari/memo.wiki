@@ -99,7 +99,7 @@ Windows 用ソフトなので，動かすためには， [Wine](https://github.c
 
 ## 空のFDDイメージを作成する
 ```shell
-$ sudo dd if/dev/zero of=イメージ名.xdf bs=1261568 count=1
+$ sudo dd if=/dev/zero of=イメージ名.xdf bs=1261568 count=1
 ```
 
 ## windows にて，USBドライブでフロッピーを1.25MBフォーマットする方法
